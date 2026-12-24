@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>IRC Electrical Repair - Blue Electrical Icon</title>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0798F4"/>
+      <stop offset="1" stop-color="#073C9D"/>
+    </linearGradient>
+  </defs>
+  <!-- Open circular energy swoosh -->
+  <path d="M75 310 C52 207 112 101 210 62 C251 46 299 43 342 55 L318 82 C282 74 244 77 211 91 C132 125 84 206 91 288 Z" fill="#0798F4"/>
+  <path d="M392 104 C455 150 485 222 475 294 C472 313 457 326 439 321 C424 317 416 302 419 287 C427 232 404 176 360 139 Z" fill="#0745A8"/>
+  <path d="M435 348 C411 421 340 467 259 468 C169 470 91 415 64 333 C57 312 67 291 85 286 C103 281 121 292 126 310 C146 369 199 407 260 406 C316 405 365 373 384 324 Z" fill="#0745A8"/>
+  <!-- Lightning bolt -->
+  <path d="M299 36 L139 251 L238 251 L187 449 L378 218 L281 218 Z" fill="#0643A5"/>
+  <!-- Plug head and prongs -->
+  <g fill="#0643A5" transform="translate(0 2)">
+    <path d="M350 318 L383 343 L409 308 C417 297 432 295 443 303 C454 311 456 326 448 337 L422 372 L452 395 L416 443 C393 474 358 481 329 462 L299 442 C273 425 267 390 286 365 Z"/>
+    <rect x="389" y="281" width="27" height="79" rx="13" transform="rotate(37 402 320)"/>
+    <rect x="438" y="310" width="27" height="79" rx="13" transform="rotate(37 451 349)"/>
+  </g>
+</svg>

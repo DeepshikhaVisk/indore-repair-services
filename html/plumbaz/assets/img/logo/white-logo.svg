@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 38" width="160" height="38" role="img" aria-label="Plumbaz">
+  <g transform="translate(2,2) scale(0.645)">
+    <path d="M24 4C33 16 40 25.5 40 32A16 16 0 1 1 8 32C8 25.5 15 16 24 4Z" fill="#4F8EDC"/>
+    <g transform="translate(24,30) rotate(-45)">
+      <rect x="-11" y="-3" width="22" height="6" rx="3" fill="#ffffff"/>
+      <circle cx="-11" cy="0" r="5.5" fill="none" stroke="#ffffff" stroke-width="3.4"/>
+      <circle cx="11" cy="0" r="5.5" fill="none" stroke="#ffffff" stroke-width="3.4"/>
+    </g>
+  </g>
+  <text x="43" y="25" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="21" letter-spacing="-0.3" fill="#ffffff">Plumbaz</text>
+</svg>

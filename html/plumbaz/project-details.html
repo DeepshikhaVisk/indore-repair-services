@@ -1,0 +1,671 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+   <meta charset="utf-8">
+   <title>Plumbaz – Plumbing & Repair Service HTML Template</title>
+   <meta name="description" content="">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+   <!-- Place favicon.ico in the root directory -->
+   <link rel="shortcut icon" type="image/svg+xml" href="assets/img/logo/favicon.svg">
+
+   <!-- CSS here -->
+   <link rel="stylesheet" href="assets/css/bootstrap.css">
+   <link rel="stylesheet" href="assets/css/animate.css">
+   <link rel="stylesheet" href="assets/css/swiper-bundle.css">
+   <link rel="stylesheet" href="assets/css/magnific-popup.css">
+   <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+   <link rel="stylesheet" href="assets/css/spacing.css">
+   <link rel="stylesheet" href="assets/css/custom-animation.css">
+   <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+
+
+   <!-- pre loader area start -->
+   <div class="tc-loading">
+      <div class="tc-loading-inner">
+         <svg class="tc-loading-gauge" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+            <circle class="tc-loading-dial" cx="110" cy="110" r="88"/>
+            <path class="tc-loading-ticks" d="M211.0 110.0L202.0 110.0M209.5 127.5L204.5 126.7M204.9 144.5L200.2 142.8M197.5 160.5L189.7 156.0M187.4 174.9L183.5 171.7M174.9 187.4L171.7 183.5M160.5 197.5L156.0 189.7M144.5 204.9L142.8 200.2M127.5 209.5L126.7 204.5M110.0 211.0L110.0 202.0M92.5 209.5L93.3 204.5M75.5 204.9L77.2 200.2M59.5 197.5L64.0 189.7M45.1 187.4L48.3 183.5M32.6 174.9L36.5 171.7M22.5 160.5L30.3 156.0M15.1 144.5L19.8 142.8M10.5 127.5L15.5 126.7M9.0 110.0L18.0 110.0M10.5 92.5L15.5 93.3M15.1 75.5L19.8 77.2M22.5 59.5L30.3 64.0M32.6 45.1L36.5 48.3M45.1 32.6L48.3 36.5M59.5 22.5L64.0 30.3M75.5 15.1L77.2 19.8M92.5 10.5L93.3 15.5M110.0 9.0L110.0 18.0M127.5 10.5L126.7 15.5M144.5 15.1L142.8 19.8M160.5 22.5L156.0 30.3M174.9 32.6L171.7 36.5M187.4 45.1L183.5 48.3M197.5 59.5L189.7 64.0M204.9 75.5L200.2 77.2M209.5 92.5L204.5 93.3"/>
+            <circle class="tc-loading-track" cx="110" cy="110" r="106"/>
+            <circle class="tc-loading-arc" cx="110" cy="110" r="106"/>
+            <g transform="translate(58 44) scale(.8)">
+               <ellipse class="tc-loading-pool" cx="120" cy="160" rx="26" ry="5"/>
+               <ellipse class="tc-loading-ripple" cx="120" cy="160" rx="18" ry="4"/>
+               <ellipse class="tc-loading-ripple is-late" cx="120" cy="160" rx="10" ry="2.5"/>
+               <path class="tc-loading-tube" d="M6 60H96Q120 60 120 84V104"/>
+               <path class="tc-loading-shine" d="M14 55H96Q125 55 125 84V100"/>
+               <path class="tc-loading-water" d="M6 60H96Q120 60 120 84V104"/>
+               <rect class="tc-loading-fitting" x="2" y="46" width="10" height="28" rx="3"/>
+               <rect class="tc-loading-fitting" x="36" y="48" width="12" height="24" rx="3"/>
+               <rect class="tc-loading-stem" x="68" y="38" width="6" height="14" rx="2"/>
+               <g class="tc-loading-valve">
+                  <circle cx="71" cy="28" r="12"/>
+                  <path d="M59 28H83M71 16V40"/>
+               </g>
+               <rect class="tc-loading-fitting" x="108" y="100" width="24" height="10" rx="3"/>
+               <path class="tc-loading-drop" d="M120 114C120 114 113 123 113 127A7 7 0 0 0 127 127C127 123 120 114 120 114Z"/>
+            </g>
+         </svg>
+         <img class="tc-loading-logo" src="assets/img/logo/white-logo.svg" alt="Plumbaz">
+      </div>
+   </div>
+   <!-- pre loader area end -->
+
+   <!-- back to top start -->
+   <div class="back-to-top-wrapper">
+      <button type="button" class="back-to-top-btn tc-back-to-top">
+         <svg width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M11 6L6 1L1 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+               stroke-linejoin="round" />
+         </svg>
+      </button>
+   </div>
+   <!-- back to top end -->
+
+   <!-- search popup start -->
+   <div class="search__popup">
+      <div class="container">
+         <div class="row">
+            <div class="col-xxl-12">
+               <div class="search__wrapper">
+                  <div class="search__top d-flex justify-content-between align-items-center">
+                     <div class="search__logo">
+                        <a href="index.html">
+                          <img src="assets/img/logo/white-logo.svg" alt="">
+                        </a>
+                     </div>
+                     <div class="search__close">
+                        <button type="button" class="search__close-btn search-close-btn">
+                           <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M17 1L1 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                              <path d="M1 1L17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                           </svg>                                 
+                        </button>
+                     </div>
+                  </div>
+                  <div class="search__form">
+                     <form action="project-details.html#">
+                        <div class="search__input">
+                           <input class="search-input-field" type="text" placeholder="Type here to search...">
+                           <span class="search-focus-border"></span>
+                           <button type="submit">
+                              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M9.55 18.1C14.272 18.1 18.1 14.272 18.1 9.55C18.1 4.82797 14.272 1 9.55 1C4.82797 1 1 4.82797 1 9.55C1 14.272 4.82797 18.1 9.55 18.1Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                 <path d="M19.0002 19.0002L17.2002 17.2002" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                              </svg> 
+                           </button>
+                        </div>
+                     </form>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- search popup end -->
+
+   <!-- offcanvas area start -->
+   <div class="tcoffcanvas-area">
+      <div class="tcoffcanvas">
+         <div class="tcoffcanvas__close-btn">
+            <button class="close-btn"><i class="fas fa-times"></i></button>
+         </div>
+         <div class="tcoffcanvas__logo">
+            <a href="index.html">
+              <img src="assets/img/logo/white-logo.svg" alt="">
+            </a>
+         </div>
+         <div class="tc-main-menu-mobile d-xl-none"></div>
+         <div class="tcoffcanvas__gallery">
+            <div class="tcoffcanvas__gallery-title">
+               <h5>Our gallery</h5>
+            </div>
+            <div class="tcoffcanvas__gallery-grid">
+               <a href="assets/img/project/work/work-1.jpg"><img src="assets/img/project/work/work-1.jpg" alt="Plumbing project 1"><i class="fa-solid fa-plus"></i></a>
+               <a href="assets/img/project/work/work-2.jpg"><img src="assets/img/project/work/work-2.jpg" alt="Plumbing project 2"><i class="fa-solid fa-plus"></i></a>
+               <a href="assets/img/project/work/work-3.jpg"><img src="assets/img/project/work/work-3.jpg" alt="Plumbing project 3"><i class="fa-solid fa-plus"></i></a>
+               <a href="assets/img/project/work/work-4.jpg"><img src="assets/img/project/work/work-4.jpg" alt="Plumbing project 4"><i class="fa-solid fa-plus"></i></a>
+               <a href="assets/img/project/work/work-5.jpg"><img src="assets/img/project/work/work-5.jpg" alt="Plumbing project 5"><i class="fa-solid fa-plus"></i></a>
+               <a href="assets/img/project/work/work-6.jpg"><img src="assets/img/project/work/work-6.jpg" alt="Plumbing project 6"><i class="fa-solid fa-plus"></i></a>
+            </div>
+         </div>
+         <div class="tcoffcanvas__contact-info">
+            <div class="tcoffcanvas__contact-title">
+               <h5>Contact us</h5>
+            </div>
+            <p class="tcoffcanvas__contact-text">Trusted local plumbers delivering fast, reliable repairs and installations across the city since 2007.</p>
+            <ul>
+               <li>
+                  <i class="fa-solid fa-location-dot"></i>
+                  <a href="https://www.google.com/maps/@23.8223586,90.3661283,15z" target="_blank">214 Waterline Avenue, Columbus, OH</a>
+               </li>
+               <li>
+                  <i class="fas fa-envelope"></i>
+                  <a href="mailto:togotheme@example.com">togotheme@example.com</a>
+               </li>
+               <li>
+                  <i class="fas fa-phone-alt"></i>
+                  <a href="tel:+18801233210">+1 (88) 0123-3210</a>
+               </li>
+            </ul>
+         </div>
+         <div class="tcoffcanvas__input">
+            <div class="tcoffcanvas__input-title">
+               <h4>Get UPdate</h4>
+            </div>
+            <form action="project-details.html#">
+               <div class="p-relative">
+                  <input type="text" placeholder="Enter mail">
+                  <button>
+                     <i class="fas fa-paper-plane"></i>
+                  </button>
+               </div>
+            </form>
+         </div>
+         <div class="tcoffcanvas__social">
+            <div class="social-icon">
+               <a href="https://twitter.com/" target="_blank" rel="noopener"><i class="fab fa-twitter"></i></a>
+               <a href="https://www.instagram.com/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+               <a href="https://www.facebook.com/" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+               <a href="https://www.pinterest.com/" target="_blank" rel="noopener"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+         </div>
+      </div>
+   </div>
+   <div class="body-overlay"></div>
+   <!-- offcanvas area end -->
+
+   <header>
+      <div class="tc-header-transparent border-color">
+         <!-- header top area start -->
+         <div class="tc-header-top-area tc-header-top-wrap tc-header-top-space p-relative black-bg">
+            <div class="container">
+               <div class="row align-items-center">
+                  <div class="col-xl-6 col-lg-8 col-md-8 col-sm-6">
+                     <div class="tc-header-top-left-box text-center text-md-start">
+                        <ul>
+                           <li>
+                              <i class="fa-solid fa-location-dot"></i>
+                              <a href="https://www.google.com/maps/search/?api=1&amp;query=214+Waterline+Avenue+Columbus+OH+43215" target="_blank" rel="noopener">214 Waterline Avenue, Columbus, OH</a>
+                           </li>
+                           <li class="d-none d-md-inline-block">
+                              <i class="fa-solid fa-envelope"></i>
+                              <a href="mailto:togotheme@example.com">togotheme@example.com</a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="col-xl-6 col-lg-4 col-md-4 col-sm-6 d-none d-sm-block">
+                     <div class="tc-header-top-right-box text-end">
+                        <ul>
+                           <li>
+                              <div class="tc-header-top-right-social">
+                                 <a href="https://www.facebook.com/" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+                                 <a href="https://www.instagram.com/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+                                 <a href="https://www.linkedin.com/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+                                 <a href="https://twitter.com/" target="_blank" rel="noopener"><i class="fa-brands fa-twitter"></i></a>
+                              </div>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>      
+         <!-- header top area end -->
+   
+         <!-- header area start -->
+         <div id="header-sticky" class="tc-header-area tc-header-style-2 tc-header-style-3">
+            <div class="container">
+               <div class="row align-items-center">
+                  <div class="col-xl-2 col-lg-4 col-md-4 col-6">
+                     <div class="tc-header-logo">
+                        <a href="index.html">
+                           <img src="assets/img/logo/white-logo.svg" alt="">
+                        </a>
+                     </div>
+                  </div>
+                  <div class="col-xl-8 d-none d-xl-block">
+                     <div class="tc-header-main-menu tc-header-menu-border-2 text-end text-xxl-start">
+                        <nav class="tc-main-menu-content">
+                           <ul>
+                              <li class="has-dropdown">
+                              <a href="index.html">Home</a>
+                                 <div class="tc-submenu submenu has-homemenu">
+                                    <div class="row gx-6 row-cols-1 row-cols-md-3 row-cols-xl-5">
+                                       <div class="col homemenu">
+                                          <div class="homemenu-thumb mb-15">
+                                             <img src="assets/img/menu/home-1.jpg" alt="">
+                                             <div class="homemenu-btn">
+                                                <a class="tc-menu-btn" href="index.html">Multi Page</a>
+                                                <a class="tc-menu-btn" href="index-one-page.html">One Page</a>
+                                                <a class="tc-menu-btn" href="index-dark.html">Dark Mode</a>
+                                             </div>
+                                          </div>
+                                          <div class="homemenu-content text-center">
+                                             <h4 class="homemenu-title">
+                                                <a href="index.html">Home 01</a>
+                                             </h4>
+                                          </div>
+                                       </div>
+                                       <div class="col homemenu">
+                                          <div class="homemenu-thumb mb-15">
+                                             <img src="assets/img/menu/home-2.jpg" alt="">
+                                             <div class="homemenu-btn">
+                                                <a class="tc-menu-btn" href="index-2.html">Multi Page</a>
+                                                <a class="tc-menu-btn" href="index-2-one-page.html">One Page</a>
+                                                <a class="tc-menu-btn" href="index-dark-2.html">Dark Mode</a>
+                                             </div>
+                                          </div>
+                                          <div class="homemenu-content text-center">
+                                             <h4 class="homemenu-title">
+                                                <a href="index-2.html">Home 02</a>
+                                             </h4>
+                                          </div>
+                                       </div>
+                                       <div class="col homemenu">
+                                          <div class="homemenu-thumb mb-15">
+                                             <img src="assets/img/menu/home-3.jpg" alt="">
+                                             <div class="homemenu-btn">
+                                                <a class="tc-menu-btn" href="index-3.html">Multi Page</a>
+                                                <a class="tc-menu-btn" href="index-3-one-page.html">One Page</a>
+                                                <a class="tc-menu-btn" href="index-dark-3.html">Dark Mode</a>
+                                             </div>
+                                          </div>
+                                          <div class="homemenu-content text-center">
+                                             <h4 class="homemenu-title">
+                                                <a href="index-3.html">Home 03</a>
+                                             </h4>
+                                          </div>
+                                       </div>
+                                       <div class="col homemenu">
+                                          <div class="homemenu-thumb mb-15">
+                                             <img src="assets/img/menu/home-4.jpg" alt="">
+                                             <div class="homemenu-btn">
+                                                <a class="tc-menu-btn" href="index-4.html">Multi Page</a>
+                                                <a class="tc-menu-btn" href="index-4-one-page.html">One Page</a>
+                                                <a class="tc-menu-btn" href="index-dark-4.html">Dark Mode</a>
+                                             </div>
+                                          </div>
+                                          <div class="homemenu-content text-center">
+                                             <h4 class="homemenu-title">
+                                                <a href="index-4.html">Home 04</a>
+                                             </h4>
+                                          </div>
+                                       </div>
+                                       <div class="col homemenu">
+                                          <div class="homemenu-thumb mb-15">
+                                             <img src="assets/img/menu/home-5.jpg" alt="">
+                                             <div class="homemenu-btn">
+                                                <a class="tc-menu-btn" href="index-5.html">Multi Page</a>
+                                                <a class="tc-menu-btn" href="index-5-one-page.html">One Page</a>
+                                                <a class="tc-menu-btn" href="index-dark-5.html">Dark Mode</a>
+                                             </div>
+                                          </div>
+                                          <div class="homemenu-content text-center">
+                                             <h4 class="homemenu-title">
+                                                <a href="index-5.html">Home 05</a>
+                                             </h4>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </li>
+                              <li class="has-dropdown"> 
+                                 <a href="about-us.html">Pages</a>
+                                 <ul class="submenu tc-submenu">
+                                    <li><a href="about-us.html">About Us</a></li>
+                                    <li><a href="team.html">Team</a></li>
+                                    <li><a href="team-details.html">Team Details</a></li>
+                                    <li><a href="testimonial.html">Testimonial</a></li>
+                                    <li><a href="gallery.html">Gallery</a></li>
+                                    <li><a href="cart.html">Cart</a></li>
+                                    <li><a href="checkout.html">Checkout</a></li>
+                                    <li><a href="price.html">Price</a></li>
+                                    <li><a href="faq.html">FAQ</a></li>
+                                    <li><a href="error.html">Error</a></li>
+                                 </ul>
+                              </li>
+                              <li class="has-dropdown">
+                                 <a href="service.html">Service</a>
+                                 <ul class="submenu tc-submenu">
+                                    <li><a href="service.html">Service</a></li>
+                                    <li><a href="service-details.html">Service Details</a></li>
+                                 </ul>
+                              </li>
+                              <li class="has-dropdown">
+                                 <a href="project.html">Project</a>
+                                 <ul class="submenu tc-submenu">
+                                    <li><a href="project.html">Project</a></li>
+                                    <li><a href="project-details.html">Project Details</a></li>
+                                 </ul>
+                              </li>
+                              <li class="has-dropdown">
+                                 <a href="shop.html">Shop</a>
+                                 <ul class="submenu tc-submenu">
+                                    <li><a href="shop.html">Shop</a></li>
+                                    <li><a href="shop-details.html">Shop Details</a></li>
+                                 </ul>
+                              </li>
+                              <li class="has-dropdown">
+                                 <a href="blog.html">Blog</a>
+                                 <ul class="submenu tc-submenu">
+                                    <li><a href="blog.html">Blog Standard</a></li>
+                                    <li><a href="blog-sidebar.html">Blog Sidebar</a></li>
+                                    <li><a href="blog-details.html">Blog Details</a></li>
+                                 </ul>
+                              </li>
+                              <li>
+                                 <a href="contact.html">Contact</a>
+                              </li>
+                           </ul>
+                        </nav>
+                     </div>
+                  </div>
+                  <div class="col-xxl-2 col-xl-2 col-lg-8 col-md-8 col-6">
+                     <div class="tc-header-right-box">
+                        <div class="tc-header-right-action d-flex align-items-center justify-content-end">
+                           <div class="tc-header-right-icon-action">
+                              <div class="tc-header-right-icon d-flex align-items-center">
+                                 <button class="search-open-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                                 <div class="tc-header-right-shop p-relative">
+                                    <a href="cart.html">
+                                       <i class="fa-solid fa-bag-shopping"></i>
+                                       <span>2</span>
+                                    </a>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="tc-header-bar d-xl-none">
+                              <button class="tc-menu-bar"><i class="fa-solid fa-bars"></i></button>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <!-- header area end -->
+      </div>
+   </header>
+
+
+   <main>
+
+      <!-- breadcrumb area start -->
+      <div class="tc-pagehead p-relative fix" data-bg-img="assets/img/breadcurmb/ph-boiler.jpg">
+         <div class="container">
+            <div class="row align-items-end">
+               <div class="col-lg-8">
+                  <div class="tc-pagehead-content">
+                     <nav class="tc-pagehead-trail">
+                        <a href="index.html"><i class="fa-solid fa-house"></i>Home</a><i class="fa-solid fa-angle-right"></i><a href="project.html">Projects</a><i class="fa-solid fa-angle-right"></i><span>Master bathroom renovation</span>
+                     </nav>
+                     <h1 class="tc-pagehead-title">Master bathroom renovation</h1>
+                     <p>A full repipe and walk-in shower for a 1970s home, finished in three weeks.</p>
+                  </div>
+               </div>
+               <div class="col-lg-4 d-none d-lg-block">
+                  <a class="tc-pagehead-call" href="tel:+18801233210">
+                     <span class="tc-pagehead-call-icon"><i class="fa-solid fa-phone-volume"></i></span>
+                     <span>
+                        <small>24/7 emergency line</small>
+                        <b>+1 (88) 0123-3210</b>
+                     </span>
+                  </a>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- breadcrumb area end -->
+
+      <!-- project-details area start -->
+      <div class="tc-detail-area pt-120 pb-120">
+         <div class="container">
+            <div class="row">
+               <div class="col-lg-8">
+                  <div class="tc-detail-body">
+                     <div class="tc-detail-hero">
+                        <img src="assets/img/project/work/work-2.jpg" alt="Finished master bathroom renovation">
+                        <span class="tc-detail-tag">Bathroom</span>
+                     </div>
+                     <div class="tc-detail-meta">
+                        <div><span>Client</span><b>Lisa Olivares</b></div>
+                        <div><span>Location</span><b>Columbus, OH</b></div>
+                        <div><span>Duration</span><b>3 weeks</b></div>
+                        <div><span>Budget</span><b>$18,500</b></div>
+                     </div>
+                     <h2>Master bathroom renovation with full repipe</h2>
+                     <p class="tc-detail-lead">A 1970s bathroom with failing galvanised pipes, low water pressure and a leaking shower valve, rebuilt into a bright, modern space.</p>
+                     <p>We replaced every supply line with PEX, rerouted the drain to fit a larger walk-in shower and installed a freestanding tub with a floor-mounted filler. All work was permitted and passed inspection on the first visit.</p>
+                     <h3>The challenge</h3>
+                     <p>The old galvanised lines had corroded internally, cutting water pressure by half. The shower valve sat inside a tiled wall with no access panel, so a slow leak had already damaged the subfloor.</p>
+                     <div class="tc-detail-gallery">
+                        <img src="assets/img/project/work/work-4.jpg" alt="Rough-in pipework">
+                        <img src="assets/img/project/work/work-7.jpg" alt="Finished vanity and toilet">
+                     </div>
+                     <h3>Our solution</h3>
+                     <ul class="tc-detail-checks">
+                        <li><i class="fa-solid fa-check"></i>Full PEX supply repipe</li>
+                        <li><i class="fa-solid fa-check"></i>New thermostatic shower valve</li>
+                        <li><i class="fa-solid fa-check"></i>Drain rerouted for walk-in shower</li>
+                        <li><i class="fa-solid fa-check"></i>Subfloor repaired and sealed</li>
+                        <li><i class="fa-solid fa-check"></i>Freestanding tub installed</li>
+                        <li><i class="fa-solid fa-check"></i>Hidden access panel added</li>
+                     </ul>
+                     <blockquote class="tc-detail-quote">
+                        <p>We finally have proper water pressure, and the new bathroom looks like something out of a magazine. The crew was spotless.</p>
+                        <cite>Lisa Olivares, Homeowner</cite>
+                     </blockquote>
+                     <div class="tc-detail-nav">
+                        <a href="project-details.html"><i class="fa-solid fa-arrow-left"></i><span><small>Previous project</small><b>Walk-in Shower Remodel</b></span></a>
+                        <a class="next" href="project-details.html"><span><small>Next project</small><b>Whole-Home Repipe</b></span><i class="fa-solid fa-arrow-right"></i></a>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-lg-4">
+                  <aside class="tc-detail-side">
+                     <div class="tc-detail-widget">
+                        <h4>Project Info</h4>
+                        <ul class="tc-detail-menu">
+                           <li><a href="project.html">Category: Bathroom<i class="fa-solid fa-folder"></i></a></li>
+                           <li><a href="project.html">Completed: March 2026<i class="fa-solid fa-calendar"></i></a></li>
+                           <li><a href="project.html">Permit: Approved<i class="fa-solid fa-circle-check"></i></a></li>
+                        </ul>
+                     </div>
+                     <div class="tc-detail-help" data-bg-img="assets/img/service/svc-1.jpg">
+                        <span class="icon"><i class="fa-solid fa-headset"></i></span>
+                        <h4>Need a plumber now?</h4>
+                        <p>Our emergency line is open 24/7.</p>
+                        <a href="tel:+18801233210">+1 (88) 0123-3210</a>
+                     </div>
+                     <div class="tc-detail-widget">
+                        <h4>Downloads</h4>
+                        <a class="tc-detail-file" href="project-details.html#"><i class="fa-solid fa-file-pdf"></i><span><b>Service Brochure</b><small>PDF · 2.4 MB</small></span><i class="dl fa-solid fa-download"></i></a>
+                        <a class="tc-detail-file" href="project-details.html#"><i class="fa-solid fa-file-lines"></i><span><b>Price Guide 2026</b><small>PDF · 1.1 MB</small></span><i class="dl fa-solid fa-download"></i></a>
+                     </div>
+                  </aside>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- project-details area end -->
+      <!-- project area start -->
+      <div class="tc-work-area grey-bg pt-120 pb-90">
+         <div class="container">
+            <div class="text-center mb-50">
+               <span class="tc-section-subtitle"><span class="tc-subtitle-mark"></span>MORE PROJECTS</span>
+               <h4 class="tc-section-title">Related projects</h4>
+            </div>
+            <div class="row">
+               <div class="col-xl-4 col-md-6 wow tcfadeUp" data-wow-duration=".9s" data-wow-delay=".3s">
+                  <a class="tc-work-item" href="project-details.html">
+                     <img src="assets/img/project/work/work-1.jpg" alt="Walk-in Shower Remodel">
+                     <div class="tc-work-info">
+                        <div>
+                           <span>Bathroom</span>
+                           <h5>Walk-in Shower Remodel</h5>
+                        </div>
+                        <i class="tc-work-arrow fa-solid fa-arrow-right"></i>
+                     </div>
+                  </a>
+               </div>
+               <div class="col-xl-4 col-md-6 wow tcfadeUp" data-wow-duration=".9s" data-wow-delay=".5s">
+                  <a class="tc-work-item" href="project-details.html">
+                     <img src="assets/img/project/work/work-2.jpg" alt="Master Bath Renovation">
+                     <div class="tc-work-info">
+                        <div>
+                           <span>Bathroom</span>
+                           <h5>Master Bath Renovation</h5>
+                        </div>
+                        <i class="tc-work-arrow fa-solid fa-arrow-right"></i>
+                     </div>
+                  </a>
+               </div>
+               <div class="col-xl-4 col-md-6 wow tcfadeUp" data-wow-duration=".9s" data-wow-delay=".7s">
+                  <a class="tc-work-item" href="project-details.html">
+                     <img src="assets/img/project/work/work-3.jpg" alt="Freestanding Tub Install">
+                     <div class="tc-work-info">
+                        <div>
+                           <span>Residential</span>
+                           <h5>Freestanding Tub Install</h5>
+                        </div>
+                        <i class="tc-work-arrow fa-solid fa-arrow-right"></i>
+                     </div>
+                  </a>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- project area end -->
+
+   </main>
+
+
+   <footer>
+
+      <!-- footer area start -->
+      <div class="tc-footer-area pt-80 p-relative z-index-3 black-bg">
+         <div class="tc-footer-shape-1 d-none d-lg-block">
+            <img src="assets/img/footer/shape-1-1.png" alt="">
+         </div>
+         <div class="tc-footer-shape-2 d-none d-lg-block">
+            <i class="fa-solid fa-screwdriver-wrench tc-footer-shape-icon one"></i>
+            <i class="fa-solid fa-droplet tc-footer-shape-icon two"></i>
+            <i class="fa-solid fa-wrench tc-footer-shape-icon three"></i>
+         </div>
+         <div class="tc-footer-shape-3 d-none d-lg-block">
+            <i class="fa-solid fa-gear tc-footer-shape-icon four"></i>
+            <i class="fa-solid fa-water tc-footer-shape-icon five"></i>
+         </div>
+         <div class="container">
+            <div class="tc-footer-cta wow tcfadeUp" data-wow-duration=".9s" data-wow-delay=".2s">
+               <div class="tc-footer-cta-left">
+                  <span class="tc-footer-cta-icon"><i class="fa-solid fa-screwdriver-wrench"></i></span>
+                  <div>
+                     <h3 class="tc-footer-cta-title">Plumbing problem? Get a free quote today.</h3>
+                     <p>Tell us what's wrong and a licensed plumber will call you back within 15 minutes.</p>
+                  </div>
+               </div>
+               <div class="tc-footer-cta-actions">
+                  <a class="tc-footer-cta-phone" href="tel:+18801233210"><i class="fa-solid fa-phone"></i>+1 (88) 0123-3210</a>
+                  <a class="tc-footer-cta-btn" href="contact.html">Request a Quote <i class="fa-solid fa-arrow-right"></i></a>
+               </div>
+            </div>
+            <div class="row">
+               <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-50 wow tcfadeUp" data-wow-duration=".9s" data-wow-delay=".3s">
+                  <div class="tc-footer-widget footer-cols-1">
+                     <div class="tc-footer-logo">
+                        <a href="index.html"><img src="assets/img/logo/white-logo.svg" alt=""></a>
+                        <span class="tc-footer-logo-text">Plumbing & Repair Service</span>
+                     </div>
+                     <div class="tc-footer-text">
+                        <p>Trusted local plumbers handling leaks, clogs and installs with honest pricing since day one </p>
+                     </div>
+                     <div class="tc-footer-social">
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://twitter.com/" target="_blank" rel="noopener"><i class="fa-brands fa-twitter"></i></a>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-xl-2 col-lg-4 col-md-6 col-sm-6 mb-50 wow tcfadeUp" data-wow-duration=".9s" data-wow-delay=".5s">
+                  <div class="tc-footer-widget footer-cols-2">
+                     <h4 class="tc-footer-title">Quick Links</h4>
+                     <div class="tc-footer-list">
+                        <ul>
+                           <li><a href="about-us.html">About Plumbaz</a></li>
+                           <li><a href="team.html">Our Team</a></li>
+                           <li><a href="project.html">Our Portfolio</a></li>
+                           <li><a href="testimonial.html">Testimonials</a></li>
+                           <li><a href="blog.html">Blog</a></li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-50 wow tcfadeUp" data-wow-duration=".9s" data-wow-delay=".7s">
+                  <div class="tc-footer-widget footer-cols-3">
+                     <h4 class="tc-footer-title">Contact Us</h4>
+                     <div class="tc-footer-contact">
+                        <a href="tel:+18801233210"><i class="fa-solid fa-phone"></i>+1 (88) 0123-3210</a>
+                        <a href="mailto:togotheme@example.com"><i class="fa-solid fa-envelope"></i>togotheme@example.com</a>
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=214+Waterline+Avenue+Columbus+OH+43215" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i>214 Waterline Avenue, Columbus, OH 43215</a>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-xl-4 col-lg-4 col-md-6 col-sm-6 mb-50 wow tcfadeUp" data-wow-duration=".9s" data-wow-delay=".9s">
+                  <div class="tc-footer-widget footer-cols-4">
+                     <h4 class="tc-footer-title">Subscribe</h4>
+                     <div class="tc-footer-subscribe">
+                        <p>Get plumbing tips, seasonal reminders and special offers in your inbox.</p>
+                        <form action="project-details.html#" class="tc-footer-subscribe-box">
+                           <input type="email" placeholder="Your email address" required>
+                           <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+      <!-- copy-right area start -->
+      <div class="tc-copyright-area tc-copyright-space black-bg-2">
+         <div class="container">
+            <div class="row">
+               <div class="col-12">
+                  <div class="tc-copyright-left text-center">
+                     <p>© Copyright 2026 by <a href="index.html">Plumbaz</a>. All Rights Reserved</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- copy-right area end -->
+      </div>
+      <!-- footer area end -->
+
+   </footer>
+
+
+   <!-- JS here -->
+   <script src="assets/js/jquery.js"></script>
+   <script src="assets/js/bootstrap-bundle.js"></script>
+   <script src="assets/js/swiper-bundle.js"></script>
+   <script src="assets/js/range-slider.js"></script>
+   <script src="assets/js/magnific-popup.js"></script>
+   <script src="assets/js/nice-select.js"></script>
+   <script src="assets/js/purecounter.js"></script>
+   <script src="assets/js/wow.js"></script>
+   <script src="assets/js/shuffle.js"></script>
+   <script src="assets/js/imagesloaded-pkgd.js"></script>
+   <script src="assets/js/main.js"></script>
+
+   
+</body>
+
+</html>
